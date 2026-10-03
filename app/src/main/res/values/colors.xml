@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#101418</color>
+    <color name="surface">#1B2127</color>
+    <color name="accent">#F55036</color>
+    <color name="text_primary">#F2F2F2</color>
+    <color name="text_secondary">#9AA4AD</color>
+    <color name="bubble_user">#2A6DF4</color>
+    <color name="bubble_bot">#2A2F36</color>
+</resources>
